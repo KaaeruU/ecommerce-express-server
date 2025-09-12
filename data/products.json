@@ -1,0 +1,2055 @@
+[
+  {
+    "id": 1,
+    "title": "iPhone 15 Pro",
+    "description": "Latest iPhone with titanium design and advanced camera system",
+    "category": "smartphones",
+    "price": 999,
+    "discountPercentage": 5.2,
+    "rating": 4.8,
+    "stock": 45,
+    "tags": ["smartphones", "apple", "mobile", "premium"],
+    "brand": "Apple",
+    "sku": "IP15P-001",
+    "weight": 0.187,
+    "dimensions": {
+      "width": 7.09,
+      "height": 14.67,
+      "depth": 0.82
+    },
+    "warrantyInformation": "1 year warranty",
+    "shippingInformation": "Ships in 24 hours",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Amazing camera quality!",
+        "date": "2025-08-15T10:30:00Z",
+        "reviewerName": "Sarah Johnson",
+        "reviewerEmail": "sarah.j@email.com"
+      }
+    ],
+    "returnPolicy": "30 days return policy",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-08-01T08:00:00Z",
+      "updatedAt": "2025-09-01T12:30:00Z",
+      "barcode": "1234567890123",
+      "qrCode": "https://example.com/qr/ip15p"
+    },
+    "images": [
+      "https://example.com/iphone15pro-1.jpg",
+      "https://example.com/iphone15pro-2.jpg"
+    ],
+    "thumbnail": "https://example.com/iphone15pro-thumb.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Samsung Galaxy S24 Ultra",
+    "description": "Premium Android smartphone with S Pen and advanced AI features",
+    "category": "smartphones",
+    "price": 1199,
+    "discountPercentage": 8.5,
+    "rating": 4.7,
+    "stock": 32,
+    "tags": ["smartphones", "samsung", "android", "premium"],
+    "brand": "Samsung",
+    "sku": "SGS24U-002",
+    "weight": 0.232,
+    "dimensions": {
+      "width": 7.91,
+      "height": 16.24,
+      "depth": 0.87
+    },
+    "warrantyInformation": "1 year warranty",
+    "shippingInformation": "Ships in 48 hours",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "S Pen is incredibly useful",
+        "date": "2025-08-18T09:20:00Z",
+        "reviewerName": "Alex Rivera",
+        "reviewerEmail": "alex.r@email.com"
+      }
+    ],
+    "returnPolicy": "30 days return policy",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-08-05T10:15:00Z",
+      "updatedAt": "2025-09-02T16:45:00Z",
+      "barcode": "1234567890124",
+      "qrCode": "https://example.com/qr/sgs24u"
+    },
+    "images": ["https://example.com/galaxy-s24-ultra-1.jpg"],
+    "thumbnail": "https://example.com/galaxy-s24-ultra-thumb.jpg"
+  },
+  {
+    "id": 3,
+    "title": "MacBook Pro 16-inch M3",
+    "description": "Professional laptop with M3 chip for ultimate performance",
+    "category": "laptops",
+    "price": 2499,
+    "discountPercentage": 3.5,
+    "rating": 4.9,
+    "stock": 15,
+    "tags": ["laptops", "apple", "professional", "m3"],
+    "brand": "Apple",
+    "sku": "MBP16M3-003",
+    "weight": 2.1,
+    "dimensions": {
+      "width": 35.57,
+      "height": 24.81,
+      "depth": 1.68
+    },
+    "warrantyInformation": "1 year warranty",
+    "shippingInformation": "Ships in 3-5 days",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Incredible performance for video editing",
+        "date": "2025-08-10T13:45:00Z",
+        "reviewerName": "David Wilson",
+        "reviewerEmail": "david.w@email.com"
+      }
+    ],
+    "returnPolicy": "30 days return policy",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-08-01T09:30:00Z",
+      "updatedAt": "2025-09-02T11:15:00Z",
+      "barcode": "1234567890125",
+      "qrCode": "https://example.com/qr/mbp16m3"
+    },
+    "images": ["https://example.com/macbook-pro-16-1.jpg"],
+    "thumbnail": "https://example.com/macbook-pro-16-thumb.jpg"
+  },
+  {
+    "id": 4,
+    "title": "Dell XPS 13",
+    "description": "Ultra-portable laptop with stunning InfinityEdge display",
+    "category": "laptops",
+    "price": 1299,
+    "discountPercentage": 10.0,
+    "rating": 4.5,
+    "stock": 22,
+    "tags": ["laptops", "dell", "ultrabook", "portable"],
+    "brand": "Dell",
+    "sku": "DXPS13-004",
+    "weight": 1.2,
+    "dimensions": {
+      "width": 29.59,
+      "height": 19.83,
+      "depth": 1.47
+    },
+    "warrantyInformation": "1 year warranty",
+    "shippingInformation": "Ships in 2-3 days",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Great build quality and portability",
+        "date": "2025-08-14T15:20:00Z",
+        "reviewerName": "Lisa Zhang",
+        "reviewerEmail": "lisa.z@email.com"
+      }
+    ],
+    "returnPolicy": "30 days return policy",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-08-02T10:45:00Z",
+      "updatedAt": "2025-09-01T13:30:00Z",
+      "barcode": "1234567890126",
+      "qrCode": "https://example.com/qr/dxps13"
+    },
+    "images": ["https://example.com/dell-xps-13-1.jpg"],
+    "thumbnail": "https://example.com/dell-xps-13-thumb.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Chanel No. 5 Eau de Parfum",
+    "description": "The iconic fragrance with timeless elegance",
+    "category": "fragrances",
+    "price": 158,
+    "discountPercentage": 0,
+    "rating": 4.8,
+    "stock": 67,
+    "tags": ["fragrances", "luxury", "women", "classic"],
+    "brand": "Chanel",
+    "sku": "CN5EDP-005",
+    "weight": 0.1,
+    "dimensions": {
+      "width": 5.5,
+      "height": 10.2,
+      "depth": 5.5
+    },
+    "warrantyInformation": "No warranty",
+    "shippingInformation": "Ships in 24 hours",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Timeless and elegant",
+        "date": "2025-08-16T12:10:00Z",
+        "reviewerName": "Maria Gonzalez",
+        "reviewerEmail": "maria.g@email.com"
+      }
+    ],
+    "returnPolicy": "No returns on opened products",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-08-01T08:30:00Z",
+      "updatedAt": "2025-09-02T14:45:00Z",
+      "barcode": "1234567890127",
+      "qrCode": "https://example.com/qr/cn5edp"
+    },
+    "images": ["https://example.com/chanel-no5-1.jpg"],
+    "thumbnail": "https://example.com/chanel-no5-thumb.jpg"
+  },
+  {
+    "id": 6,
+    "title": "The Ordinary Niacinamide 10% + Zinc 1%",
+    "description": "Concentrated serum for blemish-prone skin",
+    "category": "skincare",
+    "price": 7.2,
+    "discountPercentage": 15.0,
+    "rating": 4.3,
+    "stock": 156,
+    "tags": ["skincare", "serum", "acne", "affordable"],
+    "brand": "The Ordinary",
+    "sku": "TO-NIA-006",
+    "weight": 0.03,
+    "dimensions": {
+      "width": 3.2,
+      "height": 9.8,
+      "depth": 3.2
+    },
+    "warrantyInformation": "No warranty",
+    "shippingInformation": "Ships in 24 hours",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Great for oily skin",
+        "date": "2025-08-19T16:25:00Z",
+        "reviewerName": "Jennifer Lee",
+        "reviewerEmail": "jennifer.l@email.com"
+      }
+    ],
+    "returnPolicy": "30 days return policy",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-08-04T11:20:00Z",
+      "updatedAt": "2025-09-03T09:15:00Z",
+      "barcode": "1234567890128",
+      "qrCode": "https://example.com/qr/tonia"
+    },
+    "images": ["https://example.com/ordinary-niacinamide-1.jpg"],
+    "thumbnail": "https://example.com/ordinary-niacinamide-thumb.jpg"
+  },
+  {
+    "id": 7,
+    "title": "Organic Bananas",
+    "description": "Fresh organic bananas, perfect for snacking",
+    "category": "groceries",
+    "price": 3.99,
+    "discountPercentage": 5.0,
+    "rating": 4.2,
+    "stock": 200,
+    "tags": ["groceries", "organic", "fruit", "healthy"],
+    "brand": "Fresh Farm",
+    "sku": "FF-BAN-007",
+    "weight": 1.5,
+    "dimensions": {
+      "width": 15,
+      "height": 20,
+      "depth": 8
+    },
+    "warrantyInformation": "No warranty",
+    "shippingInformation": "Same day delivery",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Always fresh and sweet",
+        "date": "2025-09-01T08:40:00Z",
+        "reviewerName": "Robert Taylor",
+        "reviewerEmail": "robert.t@email.com"
+      }
+    ],
+    "returnPolicy": "No returns on fresh produce",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-09-03T06:00:00Z",
+      "updatedAt": "2025-09-03T15:30:00Z",
+      "barcode": "1234567890129",
+      "qrCode": "https://example.com/qr/ffban"
+    },
+    "images": ["https://example.com/bananas-1.jpg"],
+    "thumbnail": "https://example.com/bananas-thumb.jpg"
+  },
+  {
+    "id": 8,
+    "title": "Scandinavian Wall Art Set",
+    "description": "Minimalist artwork perfect for modern homes",
+    "category": "home-decoration",
+    "price": 89.99,
+    "discountPercentage": 20.0,
+    "rating": 4.6,
+    "stock": 35,
+    "tags": ["home-decoration", "art", "scandinavian", "minimalist"],
+    "brand": "Nordic Decor",
+    "sku": "ND-ART-008",
+    "weight": 0.8,
+    "dimensions": {
+      "width": 40,
+      "height": 50,
+      "depth": 2
+    },
+    "warrantyInformation": "6 months warranty",
+    "shippingInformation": "Ships in 3-5 days",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Beautiful and modern design",
+        "date": "2025-08-17T14:55:00Z",
+        "reviewerName": "Anna Petersen",
+        "reviewerEmail": "anna.p@email.com"
+      }
+    ],
+    "returnPolicy": "30 days return policy",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-08-06T13:15:00Z",
+      "updatedAt": "2025-09-01T10:20:00Z",
+      "barcode": "1234567890130",
+      "qrCode": "https://example.com/qr/ndart"
+    },
+    "images": ["https://example.com/wall-art-set-1.jpg"],
+    "thumbnail": "https://example.com/wall-art-set-thumb.jpg"
+  },
+  {
+    "id": 9,
+    "title": "Modern Leather Sofa",
+    "description": "Premium leather three-seater sofa in charcoal grey",
+    "category": "furniture",
+    "price": 1899,
+    "discountPercentage": 15.0,
+    "rating": 4.7,
+    "stock": 8,
+    "tags": ["furniture", "sofa", "leather", "modern"],
+    "brand": "ComfortMax",
+    "sku": "CM-SOFA-009",
+    "weight": 85,
+    "dimensions": {
+      "width": 220,
+      "height": 85,
+      "depth": 95
+    },
+    "warrantyInformation": "5 years warranty",
+    "shippingInformation": "Free delivery in 1-2 weeks",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Extremely comfortable and well-made",
+        "date": "2025-08-13T11:30:00Z",
+        "reviewerName": "Michael Brown",
+        "reviewerEmail": "michael.b@email.com"
+      }
+    ],
+    "returnPolicy": "30 days return policy",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-08-01T15:45:00Z",
+      "updatedAt": "2025-09-02T17:20:00Z",
+      "barcode": "1234567890131",
+      "qrCode": "https://example.com/qr/cmsofa"
+    },
+    "images": ["https://example.com/leather-sofa-1.jpg"],
+    "thumbnail": "https://example.com/leather-sofa-thumb.jpg"
+  },
+  {
+    "id": 10,
+    "title": "Essence Mascara Lash Princess",
+    "description": "Volumizing mascara for dramatic lashes",
+    "category": "beauty",
+    "price": 9.99,
+    "discountPercentage": 7.17,
+    "rating": 4.94,
+    "stock": 156,
+    "tags": ["beauty", "mascara", "volumizing", "affordable"],
+    "brand": "Essence",
+    "sku": "ESS-MASC-010",
+    "weight": 0.015,
+    "dimensions": {
+      "width": 1.5,
+      "height": 12.5,
+      "depth": 1.5
+    },
+    "warrantyInformation": "No warranty",
+    "shippingInformation": "Ships in 24 hours",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Best drugstore mascara!",
+        "date": "2025-08-28T12:45:00Z",
+        "reviewerName": "Ashley Johnson",
+        "reviewerEmail": "ashley.j@email.com"
+      }
+    ],
+    "returnPolicy": "No returns on opened products",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-08-15T09:30:00Z",
+      "updatedAt": "2025-09-03T11:20:00Z",
+      "barcode": "1234567890132",
+      "qrCode": "https://example.com/qr/essmasc"
+    },
+    "images": ["https://example.com/essence-mascara-1.jpg"],
+    "thumbnail": "https://example.com/essence-mascara-thumb.jpg"
+  },
+  {
+    "id": 11,
+    "title": "Floral Summer Dress",
+    "description": "Lightweight floral print dress perfect for summer",
+    "category": "womens-dresses",
+    "price": 79.99,
+    "discountPercentage": 25.0,
+    "rating": 4.3,
+    "stock": 45,
+    "tags": ["womens-dresses", "floral", "summer", "casual"],
+    "brand": "Summer Vibes",
+    "sku": "SV-DRESS-011",
+    "weight": 0.3,
+    "dimensions": {
+      "width": 35,
+      "height": 120,
+      "depth": 2
+    },
+    "warrantyInformation": "No warranty",
+    "shippingInformation": "Ships in 2-3 days",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Beautiful pattern and comfortable fit",
+        "date": "2025-08-26T13:20:00Z",
+        "reviewerName": "Jessica Lopez",
+        "reviewerEmail": "jessica.l@email.com"
+      }
+    ],
+    "returnPolicy": "30 days return policy",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-08-12T10:30:00Z",
+      "updatedAt": "2025-09-02T16:15:00Z",
+      "barcode": "1234567890133",
+      "qrCode": "https://example.com/qr/svdress"
+    },
+    "images": ["https://example.com/floral-dress-1.jpg"],
+    "thumbnail": "https://example.com/floral-dress-thumb.jpg"
+  },
+  {
+    "id": 12,
+    "title": "Classic White Button Shirt",
+    "description": "Premium cotton button-down shirt for men",
+    "category": "mens-shirts",
+    "price": 59.99,
+    "discountPercentage": 10.0,
+    "rating": 4.4,
+    "stock": 67,
+    "tags": ["mens-shirts", "cotton", "classic", "formal"],
+    "brand": "Gentleman's Choice",
+    "sku": "GC-SHIRT-012",
+    "weight": 0.25,
+    "dimensions": {
+      "width": 45,
+      "height": 70,
+      "depth": 2
+    },
+    "warrantyInformation": "No warranty",
+    "shippingInformation": "Ships in 24 hours",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Great quality fabric",
+        "date": "2025-08-29T11:45:00Z",
+        "reviewerName": "Thomas Anderson",
+        "reviewerEmail": "thomas.a@email.com"
+      }
+    ],
+    "returnPolicy": "30 days return policy",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-08-08T13:25:00Z",
+      "updatedAt": "2025-09-03T12:40:00Z",
+      "barcode": "1234567890134",
+      "qrCode": "https://example.com/qr/gcshirt"
+    },
+    "images": ["https://example.com/white-shirt-1.jpg"],
+    "thumbnail": "https://example.com/white-shirt-thumb.jpg"
+  },
+  {
+    "id": 13,
+    "title": "Nike Air Max 270",
+    "description": "Comfortable running shoes with Air Max technology",
+    "category": "mens-shoes",
+    "price": 150,
+    "discountPercentage": 15.0,
+    "rating": 4.6,
+    "stock": 34,
+    "tags": ["mens-shoes", "nike", "running", "comfortable"],
+    "brand": "Nike",
+    "sku": "NK-AM270-013",
+    "weight": 0.8,
+    "dimensions": {
+      "width": 12,
+      "height": 15,
+      "depth": 32
+    },
+    "warrantyInformation": "6 months warranty",
+    "shippingInformation": "Ships in 24 hours",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Most comfortable shoes I own",
+        "date": "2025-09-02T14:30:00Z",
+        "reviewerName": "Kevin Park",
+        "reviewerEmail": "kevin.p@email.com"
+      }
+    ],
+    "returnPolicy": "30 days return policy",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-08-22T15:20:00Z",
+      "updatedAt": "2025-09-03T13:50:00Z",
+      "barcode": "1234567890135",
+      "qrCode": "https://example.com/qr/nkam270"
+    },
+    "images": ["https://example.com/nike-air-max-1.jpg"],
+    "thumbnail": "https://example.com/nike-air-max-thumb.jpg"
+  },
+  {
+    "id": 14,
+    "title": "Apple Watch Series 9",
+    "description": "Advanced smartwatch with health monitoring",
+    "category": "mens-watches",
+    "price": 399,
+    "discountPercentage": 5.0,
+    "rating": 4.8,
+    "stock": 56,
+    "tags": ["mens-watches", "apple", "smartwatch", "health"],
+    "brand": "Apple",
+    "sku": "AW-S9-014",
+    "weight": 0.042,
+    "dimensions": {
+      "width": 4.5,
+      "height": 3.8,
+      "depth": 1.05
+    },
+    "warrantyInformation": "1 year warranty",
+    "shippingInformation": "Ships in 24 hours",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Perfect fitness companion",
+        "date": "2025-08-31T10:15:00Z",
+        "reviewerName": "Daniel Kim",
+        "reviewerEmail": "daniel.k@email.com"
+      }
+    ],
+    "returnPolicy": "30 days return policy",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-08-25T12:45:00Z",
+      "updatedAt": "2025-09-03T15:10:00Z",
+      "barcode": "1234567890136",
+      "qrCode": "https://example.com/qr/aws9"
+    },
+    "images": ["https://example.com/apple-watch-1.jpg"],
+    "thumbnail": "https://example.com/apple-watch-thumb.jpg"
+  },
+  {
+    "id": 15,
+    "title": "Michael Kors Ladies Watch",
+    "description": "Elegant gold-tone watch with crystal accents",
+    "category": "womens-watches",
+    "price": 225,
+    "discountPercentage": 20.0,
+    "rating": 4.5,
+    "stock": 28,
+    "tags": ["womens-watches", "michael-kors", "elegant", "gold"],
+    "brand": "Michael Kors",
+    "sku": "MK-LADIES-015",
+    "weight": 0.15,
+    "dimensions": {
+      "width": 3.8,
+      "height": 3.8,
+      "depth": 1.2
+    },
+    "warrantyInformation": "2 years warranty",
+    "shippingInformation": "Ships in 2-3 days",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Beautiful and stylish",
+        "date": "2025-08-27T16:50:00Z",
+        "reviewerName": "Catherine White",
+        "reviewerEmail": "catherine.w@email.com"
+      }
+    ],
+    "returnPolicy": "30 days return policy",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-08-14T11:30:00Z",
+      "updatedAt": "2025-09-01T13:20:00Z",
+      "barcode": "1234567890137",
+      "qrCode": "https://example.com/qr/mkladies"
+    },
+    "images": ["https://example.com/mk-watch-1.jpg"],
+    "thumbnail": "https://example.com/mk-watch-thumb.jpg"
+  },
+  {
+    "id": 16,
+    "title": "Louis Vuitton Neverfull MM",
+    "description": "Iconic tote bag in Monogram canvas",
+    "category": "womens-bags",
+    "price": 1690,
+    "discountPercentage": 0,
+    "rating": 4.9,
+    "stock": 5,
+    "tags": ["womens-bags", "luxury", "tote", "monogram"],
+    "brand": "Louis Vuitton",
+    "sku": "LV-NEVER-016",
+    "weight": 0.8,
+    "dimensions": {
+      "width": 31,
+      "height": 28,
+      "depth": 14
+    },
+    "warrantyInformation": "1 year warranty",
+    "shippingInformation": "Ships in 5-7 days",
+    "availabilityStatus": "Limited Stock",
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Worth every penny, timeless design",
+        "date": "2025-08-20T09:30:00Z",
+        "reviewerName": "Isabella Rodriguez",
+        "reviewerEmail": "isabella.r@email.com"
+      }
+    ],
+    "returnPolicy": "30 days return policy",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-08-01T14:20:00Z",
+      "updatedAt": "2025-09-03T08:45:00Z",
+      "barcode": "1234567890138",
+      "qrCode": "https://example.com/qr/lvnever"
+    },
+    "images": ["https://example.com/lv-neverfull-1.jpg"],
+    "thumbnail": "https://example.com/lv-neverfull-thumb.jpg"
+  },
+  {
+    "id": 17,
+    "title": "Diamond Stud Earrings",
+    "description": "Classic 1 carat diamond stud earrings in 14k gold",
+    "category": "womens-jewellery",
+    "price": 899,
+    "discountPercentage": 8.0,
+    "rating": 4.8,
+    "stock": 15,
+    "tags": ["womens-jewellery", "diamond", "earrings", "classic"],
+    "brand": "Diamond Collection",
+    "sku": "DC-STUD-017",
+    "weight": 0.005,
+    "dimensions": {
+      "width": 0.6,
+      "height": 0.6,
+      "depth": 0.4
+    },
+    "warrantyInformation": "Lifetime warranty",
+    "shippingInformation": "Ships in 3-5 days",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Sparkle beautifully in any light",
+        "date": "2025-08-24T17:25:00Z",
+        "reviewerName": "Olivia Thompson",
+        "reviewerEmail": "olivia.t@email.com"
+      }
+    ],
+    "returnPolicy": "30 days return policy",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-08-05T16:40:00Z",
+      "updatedAt": "2025-09-02T11:30:00Z",
+      "barcode": "1234567890139",
+      "qrCode": "https://example.com/qr/dcstud"
+    },
+    "images": ["https://example.com/diamond-studs-1.jpg"],
+    "thumbnail": "https://example.com/diamond-studs-thumb.jpg"
+  },
+  {
+    "id": 18,
+    "title": "Ray-Ban Aviator Sunglasses",
+    "description": "Classic aviator sunglasses with UV protection",
+    "category": "sunglasses",
+    "price": 154,
+    "discountPercentage": 12.0,
+    "rating": 4.7,
+    "stock": 73,
+    "tags": ["sunglasses", "ray-ban", "aviator", "classic"],
+    "brand": "Ray-Ban",
+    "sku": "RB-AVIATOR-018",
+    "weight": 0.03,
+    "dimensions": {
+      "width": 14,
+      "height": 5.1,
+      "depth": 14.5
+    },
+    "warrantyInformation": "2 years warranty",
+    "shippingInformation": "Ships in 24 hours",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Timeless style and great quality",
+        "date": "2025-09-01T12:40:00Z",
+        "reviewerName": "Marcus Johnson",
+        "reviewerEmail": "marcus.j@email.com"
+      }
+    ],
+    "returnPolicy": "30 days return policy",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-08-16T13:55:00Z",
+      "updatedAt": "2025-09-03T14:15:00Z",
+      "barcode": "1234567890140",
+      "qrCode": "https://example.com/qr/rbaviator"
+    },
+    "images": ["https://example.com/ray-ban-aviator-1.jpg"],
+    "thumbnail": "https://example.com/ray-ban-aviator-thumb.jpg"
+  },
+  {
+    "id": 19,
+    "title": "Tesla Model 3 Floor Mats",
+    "description": "Custom-fit all-weather floor mats for Tesla Model 3",
+    "category": "automotive",
+    "price": 129.99,
+    "discountPercentage": 15.0,
+    "rating": 4.6,
+    "stock": 42,
+    "tags": ["automotive", "tesla", "floor-mats", "accessories"],
+    "brand": "TeslaMats",
+    "sku": "TM-MATS-019",
+    "weight": 3.2,
+    "dimensions": {
+      "width": 50,
+      "height": 35,
+      "depth": 5
+    },
+    "warrantyInformation": "2 years warranty",
+    "shippingInformation": "Ships in 2-3 days",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Perfect fit and excellent quality",
+        "date": "2025-08-23T15:20:00Z",
+        "reviewerName": "Alex Chen",
+        "reviewerEmail": "alex.c@email.com"
+      }
+    ],
+    "returnPolicy": "30 days return policy",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-08-11T10:15:00Z",
+      "updatedAt": "2025-09-02T16:40:00Z",
+      "barcode": "1234567890141",
+      "qrCode": "https://example.com/qr/tmmats"
+    },
+    "images": ["https://example.com/tesla-mats-1.jpg"],
+    "thumbnail": "https://example.com/tesla-mats-thumb.jpg"
+  },
+  {
+    "id": 20,
+    "title": "Harley Davidson Leather Jacket",
+    "description": "Genuine leather motorcycle jacket with classic styling",
+    "category": "motorcycle",
+    "price": 449,
+    "discountPercentage": 10.0,
+    "rating": 4.8,
+    "stock": 16,
+    "tags": ["motorcycle", "harley-davidson", "leather", "jacket"],
+    "brand": "Harley-Davidson",
+    "sku": "HD-JACKET-020",
+    "weight": 1.8,
+    "dimensions": {
+      "width": 55,
+      "height": 70,
+      "depth": 8
+    },
+    "warrantyInformation": "1 year warranty",
+    "shippingInformation": "Ships in 3-5 days",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Top quality leather and craftsmanship",
+        "date": "2025-08-19T14:35:00Z",
+        "reviewerName": "Jake Miller",
+        "reviewerEmail": "jake.m@email.com"
+      }
+    ],
+    "returnPolicy": "30 days return policy",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-08-07T12:50:00Z",
+      "updatedAt": "2025-09-01T09:25:00Z",
+      "barcode": "1234567890142",
+      "qrCode": "https://example.com/qr/hdjacket"
+    },
+    "images": ["https://example.com/hd-jacket-1.jpg"],
+    "thumbnail": "https://example.com/hd-jacket-thumb.jpg"
+  },
+  {
+    "id": 21,
+    "title": "Phillips Hue Smart Bulb",
+    "description": "Color-changing LED smart bulb with app control",
+    "category": "lighting",
+    "price": 49.99,
+    "discountPercentage": 18.0,
+    "rating": 4.5,
+    "stock": 134,
+    "tags": ["lighting", "smart", "led", "color-changing"],
+    "brand": "Philips",
+    "sku": "PH-HUE-021",
+    "weight": 0.1,
+    "dimensions": {
+      "width": 6.2,
+      "height": 11,
+      "depth": 6.2
+    },
+    "warrantyInformation": "2 years warranty",
+    "shippingInformation": "Ships in 24 hours",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Easy to set up and great app",
+        "date": "2025-09-02T11:10:00Z",
+        "reviewerName": "Sarah Connor",
+        "reviewerEmail": "sarah.connor@email.com"
+      }
+    ],
+    "returnPolicy": "30 days return policy",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-08-28T14:30:00Z",
+      "updatedAt": "2025-09-03T15:25:00Z",
+      "barcode": "1234567890143",
+      "qrCode": "https://example.com/qr/phhue"
+    },
+    "images": ["https://example.com/philips-hue-1.jpg"],
+    "thumbnail": "https://example.com/philips-hue-thumb.jpg"
+  },
+  {
+    "id": 22,
+    "title": "Nike Gym Bag",
+    "description": "Spacious duffel bag perfect for gym and travel",
+    "category": "sports-accessories",
+    "price": 69.99,
+    "discountPercentage": 20.0,
+    "rating": 4.4,
+    "stock": 87,
+    "tags": ["sports-accessories", "nike", "gym", "duffel"],
+    "brand": "Nike",
+    "sku": "NK-GYM-022",
+    "weight": 0.8,
+    "dimensions": {
+      "width": 60,
+      "height": 30,
+      "depth": 30
+    },
+    "warrantyInformation": "1 year warranty",
+    "shippingInformation": "Ships in 24 hours",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Durable and lots of space",
+        "date": "2025-09-01T16:20:00Z",
+        "reviewerName": "Ryan Parker",
+        "reviewerEmail": "ryan.p@email.com"
+      }
+    ],
+    "returnPolicy": "30 days return policy",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-08-21T15:45:00Z",
+      "updatedAt": "2025-09-03T13:15:00Z",
+      "barcode": "1234567890144",
+      "qrCode": "https://example.com/qr/nkgym"
+    },
+    "images": ["https://example.com/nike-gym-bag-1.jpg"],
+    "thumbnail": "https://example.com/nike-gym-bag-thumb.jpg"
+  },
+  {
+    "id": 23,
+    "title": "KitchenAid Stand Mixer",
+    "description": "Professional 5-quart stand mixer for baking",
+    "category": "kitchen-accessories",
+    "price": 379.99,
+    "discountPercentage": 15.0,
+    "rating": 4.9,
+    "stock": 23,
+    "tags": ["kitchen-accessories", "kitchenaid", "mixer", "baking"],
+    "brand": "KitchenAid",
+    "sku": "KA-MIXER-023",
+    "weight": 10.9,
+    "dimensions": {
+      "width": 35.3,
+      "height": 35.1,
+      "depth": 22.1
+    },
+    "warrantyInformation": "1 year warranty",
+    "shippingInformation": "Ships in 3-5 days",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Best investment for my kitchen",
+        "date": "2025-08-15T10:30:00Z",
+        "reviewerName": "Julia Baker",
+        "reviewerEmail": "julia.b@email.com"
+      }
+    ],
+    "returnPolicy": "30 days return policy",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-08-03T13:25:00Z",
+      "updatedAt": "2025-09-02T14:40:00Z",
+      "barcode": "1234567890154",
+      "qrCode": "https://example.com/qr/kamixer"
+    },
+    "images": ["https://example.com/kitchenaid-mixer-1.jpg"],
+    "thumbnail": "https://example.com/kitchenaid-mixer-thumb.jpg"
+  },
+  {
+    "id": 24,
+    "title": "iPad Air 5th Generation",
+    "description": "Powerful tablet with M1 chip and stunning display",
+    "category": "tablets",
+    "price": 599,
+    "discountPercentage": 8.0,
+    "rating": 4.7,
+    "stock": 39,
+    "tags": ["tablets", "apple", "ipad", "m1"],
+    "brand": "Apple",
+    "sku": "IPAD-AIR5-024",
+    "weight": 0.461,
+    "dimensions": {
+      "width": 17.85,
+      "height": 24.76,
+      "depth": 0.61
+    },
+    "warrantyInformation": "1 year warranty",
+    "shippingInformation": "Ships in 24 hours",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Perfect for work and entertainment",
+        "date": "2025-08-28T14:55:00Z",
+        "reviewerName": "Amanda Foster",
+        "reviewerEmail": "amanda.f@email.com"
+      }
+    ],
+    "returnPolicy": "30 days return policy",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-08-18T16:10:00Z",
+      "updatedAt": "2025-09-03T10:30:00Z",
+      "barcode": "1234567890146",
+      "qrCode": "https://example.com/qr/ipadair5"
+    },
+    "images": ["https://example.com/ipad-air-1.jpg"],
+    "thumbnail": "https://example.com/ipad-air-thumb.jpg"
+  },
+  {
+    "id": 25,
+    "title": "Wireless Charging Pad",
+    "description": "Fast wireless charging pad compatible with all Qi devices",
+    "category": "mobile-accessories",
+    "price": 29.99,
+    "discountPercentage": 25.0,
+    "rating": 4.3,
+    "stock": 178,
+    "tags": ["mobile-accessories", "wireless", "charging", "qi"],
+    "brand": "TechCharge",
+    "sku": "TC-WIRELESS-025",
+    "weight": 0.2,
+    "dimensions": {
+      "width": 10,
+      "height": 10,
+      "depth": 1
+    },
+    "warrantyInformation": "1 year warranty",
+    "shippingInformation": "Ships in 24 hours",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Charges quickly and looks sleek",
+        "date": "2025-09-02T18:20:00Z",
+        "reviewerName": "Peter Kim",
+        "reviewerEmail": "peter.k@example.com"
+      }
+    ],
+    "returnPolicy": "30 days return policy",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-08-30T12:15:00Z",
+      "updatedAt": "2025-09-03T14:50:00Z",
+      "barcode": "1234567890147",
+      "qrCode": "https://example.com/qr/tcwireless"
+    },
+    "images": ["https://example.com/wireless-charger-1.jpg"],
+    "thumbnail": "https://example.com/wireless-charger-thumb.jpg"
+  },
+  {
+    "id": 26,
+    "title": "Google Pixel 8",
+    "description": "Advanced smartphone with Google AI and excellent camera",
+    "category": "smartphones",
+    "price": 699,
+    "discountPercentage": 15.0,
+    "rating": 4.5,
+    "stock": 47,
+    "tags": ["smartphones", "google", "android", "ai"],
+    "brand": "Google",
+    "sku": "GP8-026",
+    "weight": 0.187,
+    "dimensions": {
+      "width": 7.04,
+      "height": 15.05,
+      "depth": 0.89
+    },
+    "warrantyInformation": "1 year warranty",
+    "shippingInformation": "Ships in 24 hours",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Great AI features and smooth performance",
+        "date": "2025-09-01T09:15:00Z",
+        "reviewerName": "Sophie Martin",
+        "reviewerEmail": "sophie.m@example.com"
+      }
+    ],
+    "returnPolicy": "30 days return policy",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-08-25T11:40:00Z",
+      "updatedAt": "2025-09-03T16:25:00Z",
+      "barcode": "1234567890148",
+      "qrCode": "https://example.com/qr/gp8"
+    },
+    "images": ["https://example.com/pixel-8-1.jpg"],
+    "thumbnail": "https://example.com/pixel-8-thumb.jpg"
+  },
+  {
+    "id": 27,
+    "title": "ASUS ROG Gaming Laptop",
+    "description": "High-performance gaming laptop with RTX 4070",
+    "category": "laptops",
+    "price": 1799,
+    "discountPercentage": 12.0,
+    "rating": 4.6,
+    "stock": 19,
+    "tags": ["laptops", "asus", "gaming", "rtx"],
+    "brand": "ASUS",
+    "sku": "ASUS-ROG-027",
+    "weight": 2.4,
+    "dimensions": {
+      "width": 35.4,
+      "height": 25.9,
+      "depth": 2.24
+    },
+    "warrantyInformation": "2 years warranty",
+    "shippingInformation": "Ships in 3-5 days",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Runs all games at max settings",
+        "date": "2025-08-22T13:30:00Z",
+        "reviewerName": "Gaming Pro",
+        "reviewerEmail": "gaming.pro@example.com"
+      }
+    ],
+    "returnPolicy": "30 days return policy",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-08-09T15:20:00Z",
+      "updatedAt": "2025-09-02T12:45:00Z",
+      "barcode": "1234567890149",
+      "qrCode": "https://example.com/qr/asusrog"
+    },
+    "images": ["https://example.com/asus-rog-1.jpg"],
+    "thumbnail": "https://example.com/asus-rog-thumb.jpg"
+  },
+  {
+    "id": 28,
+    "title": "Tom Ford Black Orchid",
+    "description": "Luxurious unisex fragrance with rich, dark notes",
+    "category": "fragrances",
+    "price": 185,
+    "discountPercentage": 3.0,
+    "rating": 4.7,
+    "stock": 34,
+    "tags": ["fragrances", "tom-ford", "luxury", "unisex"],
+    "brand": "Tom Ford",
+    "sku": "TF-BO-028",
+    "weight": 0.1,
+    "dimensions": {
+      "width": 5.8,
+      "height": 11.2,
+      "depth": 5.8
+    },
+    "warrantyInformation": "No warranty",
+    "shippingInformation": "Ships in 24 hours",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Sophisticated and long-lasting",
+        "date": "2025-08-29T17:45:00Z",
+        "reviewerName": "Luxury Lover",
+        "reviewerEmail": "luxury.lover@example.com"
+      }
+    ],
+    "returnPolicy": "No returns on opened products",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-08-12T14:35:00Z",
+      "updatedAt": "2025-09-03T11:20:00Z",
+      "barcode": "1234567890150",
+      "qrCode": "https://example.com/qr/tfbo"
+    },
+    "images": ["https://example.com/tom-ford-bo-1.jpg"],
+    "thumbnail": "https://example.com/tom-ford-bo-thumb.jpg"
+  },
+  {
+    "id": 29,
+    "title": "Neutrogena Hydra Boost",
+    "description": "Hydrating gel moisturizer with hyaluronic acid",
+    "category": "skincare",
+    "price": 18.99,
+    "discountPercentage": 20.0,
+    "rating": 4.4,
+    "stock": 142,
+    "tags": ["skincare", "moisturizer", "hyaluronic-acid", "hydrating"],
+    "brand": "Neutrogena",
+    "sku": "NEU-HB-029",
+    "weight": 0.05,
+    "dimensions": {
+      "width": 6.5,
+      "height": 12.8,
+      "depth": 6.5
+    },
+    "warrantyInformation": "No warranty",
+    "shippingInformation": "Ships in 24 hours",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Lightweight and very hydrating",
+        "date": "2025-09-01T14:20:00Z",
+        "reviewerName": "Skincare Guru",
+        "reviewerEmail": "skincare.guru@example.com"
+      }
+    ],
+    "returnPolicy": "30 days return policy",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-08-27T09:50:00Z",
+      "updatedAt": "2025-09-03T15:40:00Z",
+      "barcode": "1234567890151",
+      "qrCode": "https://example.com/qr/neuhb"
+    },
+    "images": ["https://example.com/neutrogena-hydra-1.jpg"],
+    "thumbnail": "https://example.com/neutrogena-hydra-thumb.jpg"
+  },
+  {
+    "id": 30,
+    "title": "Whole Grain Bread",
+    "description": "Freshly baked whole grain bread with seeds",
+    "category": "groceries",
+    "price": 4.49,
+    "discountPercentage": 0,
+    "rating": 4.1,
+    "stock": 85,
+    "tags": ["groceries", "bread", "whole-grain", "healthy"],
+    "brand": "Baker's Choice",
+    "sku": "BC-BREAD-030",
+    "weight": 0.7,
+    "dimensions": {
+      "width": 12,
+      "height": 25,
+      "depth": 10
+    },
+    "warrantyInformation": "No warranty",
+    "shippingInformation": "Same day delivery",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Great taste and texture",
+        "date": "2025-09-02T09:15:00Z",
+        "reviewerName": "Mark Johnson",
+        "reviewerEmail": "mark.j@example.com"
+      }
+    ],
+    "returnPolicy": "No returns on fresh produce",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-09-03T07:30:00Z",
+      "updatedAt": "2025-09-03T15:00:00Z",
+      "barcode": "1234567890152",
+      "qrCode": "https://example.com/qr/bcbread"
+    },
+    "images": ["https://example.com/whole-grain-bread-1.jpg"],
+    "thumbnail": "https://example.com/whole-grain-bread-thumb.jpg"
+  },
+  {
+    "id": 31,
+    "title": "LED String Lights",
+    "description": "Warm white LED string lights for cozy ambiance",
+    "category": "home-decoration",
+    "price": 24.99,
+    "discountPercentage": 12.0,
+    "rating": 4.4,
+    "stock": 78,
+    "tags": ["home-decoration", "lights", "led", "ambiance"],
+    "brand": "Cozy Home",
+    "sku": "CH-LED-031",
+    "weight": 0.3,
+    "dimensions": {
+      "width": 15,
+      "height": 15,
+      "depth": 5
+    },
+    "warrantyInformation": "1 year warranty",
+    "shippingInformation": "Ships in 24 hours",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Creates perfect atmosphere",
+        "date": "2025-08-30T19:20:00Z",
+        "reviewerName": "Emily Watson",
+        "reviewerEmail": "emily.w@example.com"
+      }
+    ],
+    "returnPolicy": "30 days return policy",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-08-20T11:45:00Z",
+      "updatedAt": "2025-09-03T14:30:00Z",
+      "barcode": "1234567890153",
+      "qrCode": "https://example.com/qr/chled"
+    },
+    "images": ["https://example.com/led-string-lights-1.jpg"],
+    "thumbnail": "https://example.com/led-string-lights-thumb.jpg"
+  },
+  {
+    "id": 32,
+    "title": "Wooden Dining Table",
+    "description": "Solid oak dining table for 6 people",
+    "category": "furniture",
+    "price": 899,
+    "discountPercentage": 8.0,
+    "rating": 4.5,
+    "stock": 12,
+    "tags": ["furniture", "table", "dining", "oak"],
+    "brand": "WoodCraft",
+    "sku": "WC-TABLE-032",
+    "weight": 45,
+    "dimensions": {
+      "width": 180,
+      "height": 75,
+      "depth": 90
+    },
+    "warrantyInformation": "3 years warranty",
+    "shippingInformation": "Free delivery in 2-3 weeks",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Beautiful craftsmanship",
+        "date": "2025-08-25T16:10:00Z",
+        "reviewerName": "Linda Martinez",
+        "reviewerEmail": "linda.m@example.com"
+      }
+    ],
+    "returnPolicy": "30 days return policy",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-08-10T12:20:00Z",
+      "updatedAt": "2025-09-01T14:50:00Z",
+      "barcode": "1234567890154",
+      "qrCode": "https://example.com/qr/wctable"
+    },
+    "images": ["https://example.com/dining-table-1.jpg"],
+    "thumbnail": "https://example.com/dining-table-thumb.jpg"
+  },
+  {
+    "id": 33,
+    "title": "Fenty Beauty Foundation",
+    "description": "Pro Filt'r Soft Matte Longwear Foundation",
+    "category": "beauty",
+    "price": 36,
+    "discountPercentage": 5.0,
+    "rating": 4.6,
+    "stock": 89,
+    "tags": ["beauty", "foundation", "matte", "longwear"],
+    "brand": "Fenty Beauty",
+    "sku": "FB-FOUND-033",
+    "weight": 0.032,
+    "dimensions": {
+      "width": 4.5,
+      "height": 11.8,
+      "depth": 4.5
+    },
+    "warrantyInformation": "No warranty",
+    "shippingInformation": "Ships in 24 hours",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Perfect shade match and coverage",
+        "date": "2025-09-01T15:30:00Z",
+        "reviewerName": "Zara Ahmed",
+        "reviewerEmail": "zara.a@example.com"
+      }
+    ],
+    "returnPolicy": "No returns on opened products",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-08-18T14:15:00Z",
+      "updatedAt": "2025-09-03T10:45:00Z",
+      "barcode": "1234567890155",
+      "qrCode": "https://example.com/qr/fbfound"
+    },
+    "images": ["https://example.com/fenty-foundation-1.jpg"],
+    "thumbnail": "https://example.com/fenty-foundation-thumb.jpg"
+  },
+  {
+    "id": 34,
+    "title": "Elegant Evening Dress",
+    "description": "Black cocktail dress perfect for special occasions",
+    "category": "womens-dresses",
+    "price": 149.99,
+    "discountPercentage": 30.0,
+    "rating": 4.7,
+    "stock": 23,
+    "tags": ["womens-dresses", "evening", "cocktail", "elegant"],
+    "brand": "Elegant Night",
+    "sku": "EN-DRESS-034",
+    "weight": 0.4,
+    "dimensions": {
+      "width": 40,
+      "height": 150,
+      "depth": 3
+    },
+    "warrantyInformation": "No warranty",
+    "shippingInformation": "Ships in 2-3 days",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Perfect fit and stunning design",
+        "date": "2025-08-31T18:45:00Z",
+        "reviewerName": "Grace Kelly",
+        "reviewerEmail": "grace.k@example.com"
+      }
+    ],
+    "returnPolicy": "30 days return policy",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-08-15T10:00:00Z",
+      "updatedAt": "2025-09-03T13:00:00Z",
+      "barcode": "1234567890156",
+      "qrCode": "https://example.com/qr/eleganteveningdress"
+    },
+    "images": ["https://example.com/elegant-evening-1.jpg"],
+    "thumbnail": "https://example.com/elegant-evening-thumb.jpg"
+  },
+  {
+    "id": 35,
+    "title": "Adidas Ultraboost Sneakers",
+    "description": "High-performance sneakers with responsive cushioning",
+    "category": "mens-shoes",
+    "price": 180,
+    "discountPercentage": 10,
+    "rating": 4.5,
+    "stock": 40,
+    "tags": ["mens-shoes", "adidas", "sneakers", "running"],
+    "brand": "Adidas",
+    "sku": "AD-ULTRA-035",
+    "weight": 0.9,
+    "dimensions": {
+      "width": 25,
+      "height": 10,
+      "depth": 15
+    },
+    "warrantyInformation": "6 months warranty",
+    "shippingInformation": "Ships in 3-4 days",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Very comfortable and stylish",
+        "date": "2025-09-01T10:00:00Z",
+        "reviewerName": "Mark Russo",
+        "reviewerEmail": "mark.r@example.com"
+      }
+    ],
+    "returnPolicy": "30 days return policy",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-09-01T08:00:00Z",
+      "updatedAt": "2025-09-03T10:00:00Z",
+      "barcode": "1234567890156",
+      "qrCode": "https://example.com/qr/adultra"
+    },
+    "images": ["https://example.com/adidas-ultraboost-1.jpg"],
+    "thumbnail": "https://example.com/adidas-ultraboost-thumb.jpg"
+  },
+  {
+    "id": 36,
+    "title": "Reebok Classic Leather Shoes",
+    "description": "Timeless leather sneakers with retro design",
+    "category": "mens-shoes",
+    "price": 120,
+    "discountPercentage": 12,
+    "rating": 4.4,
+    "stock": 55,
+    "tags": ["mens-shoes", "reebok", "classic", "retro"],
+    "brand": "Reebok",
+    "sku": "RB-CLASSIC-036",
+    "weight": 0.85,
+    "dimensions": {
+      "width": 24,
+      "height": 9,
+      "depth": 14
+    },
+    "warrantyInformation": "6 months warranty",
+    "shippingInformation": "Ships in 3 days",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Great vintage look and comfort",
+        "date": "2025-09-02T11:00:00Z",
+        "reviewerName": "Laura Green",
+        "reviewerEmail": "laura.g@example.com"
+      }
+    ],
+    "returnPolicy": "30 days return policy",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-09-01T09:00:00Z",
+      "updatedAt": "2025-09-03T11:30:00Z",
+      "barcode": "1234567890157",
+      "qrCode": "https://example.com/qr/rbclassic"
+    },
+    "images": ["https://example.com/reebok-classic-1.jpg"],
+    "thumbnail": "https://example.com/reebok-classic-thumb.jpg"
+  },
+  {
+    "id": 37,
+    "title": "Lenovo ThinkPad X1 Carbon",
+    "description": "Ultra-light business laptop with durable design",
+    "category": "laptops",
+    "price": 1399,
+    "discountPercentage": 7,
+    "rating": 4.7,
+    "stock": 30,
+    "tags": ["laptops", "lenovo", "business", "ultralight"],
+    "brand": "Lenovo",
+    "sku": "LT-X1-037",
+    "weight": 1.1,
+    "dimensions": {
+      "width": 31,
+      "height": 22,
+      "depth": 1.5
+    },
+    "warrantyInformation": "1 year warranty",
+    "shippingInformation": "Ships in 2-3 days",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Exceptional performance and design",
+        "date": "2025-09-02T09:30:00Z",
+        "reviewerName": "Daniel Lee",
+        "reviewerEmail": "daniel.l@example.com"
+      }
+    ],
+    "returnPolicy": "30 days return policy",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-09-01T10:00:00Z",
+      "updatedAt": "2025-09-03T12:30:00Z",
+      "barcode": "1234567890158",
+      "qrCode": "https://example.com/qr/thinkpadx1"
+    },
+    "images": ["https://example.com/lenovo-x1-1.jpg"],
+    "thumbnail": "https://example.com/lenovo-x1-thumb.jpg"
+  },
+  {
+    "id": 38,
+    "title": "L'Oreal Paris Revitalift Serum",
+    "description": "Anti-aging serum with hyaluronic acid and retinol",
+    "category": "skincare",
+    "price": 29.99,
+    "discountPercentage": 10,
+    "rating": 4.5,
+    "stock": 120,
+    "tags": ["skincare", "serum", "anti-aging", "loreal"],
+    "brand": "L'Oreal Paris",
+    "sku": "LOREAL-SERUM-038",
+    "weight": 0.05,
+    "dimensions": {
+      "width": 5,
+      "height": 15,
+      "depth": 5
+    },
+    "warrantyInformation": "No warranty",
+    "shippingInformation": "Ships in 24 hours",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Noticeable improvement in skin texture",
+        "date": "2025-09-01T13:00:00Z",
+        "reviewerName": "Alice Brown",
+        "reviewerEmail": "alice.b@example.com"
+      }
+    ],
+    "returnPolicy": "30 days return policy",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-09-01T11:00:00Z",
+      "updatedAt": "2025-09-03T14:00:00Z",
+      "barcode": "1234567890159",
+      "qrCode": "https://example.com/qr/lorealrevitalift"
+    },
+    "images": ["https://example.com/loreal-serum-1.jpg"],
+    "thumbnail": "https://example.com/loreal-serum-thumb.jpg"
+  },
+  {
+    "id": 39,
+    "title": "Gucci GG Marmont Bag",
+    "description": "Luxury shoulder bag with iconic GG design",
+    "category": "womens-bags",
+    "price": 2300,
+    "discountPercentage": 5,
+    "rating": 4.8,
+    "stock": 7,
+    "tags": ["womens-bags", "gucci", "luxury", "tote"],
+    "brand": "Gucci",
+    "sku": "GUCCI-MARM-039",
+    "weight": 0.6,
+    "dimensions": {
+      "width": 28,
+      "height": 22,
+      "depth": 10
+    },
+    "warrantyInformation": "1 year warranty",
+    "shippingInformation": "Ships in 5-7 days",
+    "availabilityStatus": "Limited Stock",
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Absolutely stunning and versatile",
+        "date": "2025-09-01T17:00:00Z",
+        "reviewerName": "Sophia King",
+        "reviewerEmail": "sophia.k@example.com"
+      }
+    ],
+    "returnPolicy": "30 days return policy",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-09-01T12:00:00Z",
+      "updatedAt": "2025-09-03T15:00:00Z",
+      "barcode": "1234567890160",
+      "qrCode": "https://example.com/qr/guccigmarm"
+    },
+    "images": ["https://example.com/gucci-marm-1.jpg"],
+    "thumbnail": "https://example.com/gucci-marm-thumb.jpg"
+  },
+  {
+    "id": 40,
+    "title": "Ray-Ban Wayfarer Sunglasses",
+    "description": "Classic Wayfarer design with modern durability",
+    "category": "sunglasses",
+    "price": 130,
+    "discountPercentage": 10,
+    "rating": 4.7,
+    "stock": 60,
+    "tags": ["sunglasses", "ray-ban", "wayfarer", "classic"],
+    "brand": "Ray-Ban",
+    "sku": "RB-WAYF-040",
+    "weight": 0.03,
+    "dimensions": {
+      "width": 14,
+      "height": 5,
+      "depth": 14
+    },
+    "warrantyInformation": "2 years warranty",
+    "shippingInformation": "Ships in 24 hours",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Iconic design, perfect for everyday wear",
+        "date": "2025-09-02T12:00:00Z",
+        "reviewerName": "Oliver Twist",
+        "reviewerEmail": "oliver.t@example.com"
+      }
+    ],
+    "returnPolicy": "30 days return policy",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-09-01T12:30:00Z",
+      "updatedAt": "2025-09-03T16:00:00Z",
+      "barcode": "1234567890161",
+      "qrCode": "https://example.com/qr/rbwayfarer"
+    },
+    "images": ["https://example.com/rb-wayfarer-1.jpg"],
+    "thumbnail": "https://example.com/rb-wayfarer-thumb.jpg"
+  },
+  {
+    "id": 41,
+    "title": "Casual Denim Jacket",
+    "description": "Classic denim jacket with a comfortable fit",
+    "category": "mens-shirts",
+    "price": 89.99,
+    "discountPercentage": 20,
+    "rating": 4.3,
+    "stock": 50,
+    "tags": ["mens-shirts", "denim", "jacket", "casual"],
+    "brand": "Levi's",
+    "sku": "LS-DENIM-041",
+    "weight": 0.8,
+    "dimensions": {
+      "width": 45,
+      "height": 60,
+      "depth": 5
+    },
+    "warrantyInformation": "No warranty",
+    "shippingInformation": "Ships in 2-3 days",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Great quality denim",
+        "date": "2025-09-01T14:50:00Z",
+        "reviewerName": "Emma Stone",
+        "reviewerEmail": "emma.s@example.com"
+      }
+    ],
+    "returnPolicy": "30 days return policy",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-09-01T13:30:00Z",
+      "updatedAt": "2025-09-03T12:00:00Z",
+      "barcode": "1234567890162",
+      "qrCode": "https://example.com/qr/denimjacket"
+    },
+    "images": ["https://example.com/denim-jacket-1.jpg"],
+    "thumbnail": "https://example.com/denim-jacket-thumb.jpg"
+  },
+  {
+    "id": 42,
+    "title": "Adidas Soccer Ball",
+    "description": "FIFA-approved soccer ball for professional training",
+    "category": "sports-accessories",
+    "price": 29.99,
+    "discountPercentage": 10,
+    "rating": 4.5,
+    "stock": 100,
+    "tags": ["sports-accessories", "adidas", "soccer ball", "football"],
+    "brand": "Adidas",
+    "sku": "AD-SBALL-042",
+    "weight": 0.45,
+    "dimensions": {
+      "width": 22,
+      "height": 22,
+      "depth": 22
+    },
+    "warrantyInformation": "No warranty",
+    "shippingInformation": "Ships in 24 hours",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Perfect for training and matches",
+        "date": "2025-09-02T10:00:00Z",
+        "reviewerName": "Carlos Gomez",
+        "reviewerEmail": "carlos.g@example.com"
+      }
+    ],
+    "returnPolicy": "30 days return policy",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-09-01T14:00:00Z",
+      "updatedAt": "2025-09-03T13:00:00Z",
+      "barcode": "1234567890163",
+      "qrCode": "https://example.com/qr/adsoccerball"
+    },
+    "images": ["https://example.com/adidas-soccerball-1.jpg"],
+    "thumbnail": "https://example.com/adidas-soccerball-thumb.jpg"
+  },
+  {
+    "id": 43,
+    "title": "Organic Almond Milk",
+    "description": "Unsweetened organic almond milk for a healthy diet",
+    "category": "groceries",
+    "price": 3.49,
+    "discountPercentage": 0,
+    "rating": 4.3,
+    "stock": 150,
+    "tags": ["groceries", "organic", "almond milk", "healthy"],
+    "brand": "Nature's Best",
+    "sku": "NB-ALMOND-043",
+    "weight": 1,
+    "dimensions": {
+      "width": 10,
+      "height": 20,
+      "depth": 10
+    },
+    "warrantyInformation": "No warranty",
+    "shippingInformation": "Ships in 24 hours",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Tastes great and is very fresh",
+        "date": "2025-09-01T08:25:00Z",
+        "reviewerName": "Samantha Lee",
+        "reviewerEmail": "samantha.l@example.com"
+      }
+    ],
+    "returnPolicy": "No returns on fresh produce",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-09-01T08:00:00Z",
+      "updatedAt": "2025-09-03T14:30:00Z",
+      "barcode": "1234567890164",
+      "qrCode": "https://example.com/qr/orgalmondmilk"
+    },
+    "images": ["https://example.com/organic-almondmilk-1.jpg"],
+    "thumbnail": "https://example.com/organic-almondmilk-thumb.jpg"
+  },
+  {
+    "id": 44,
+    "title": "Ceramic Dinner Set",
+    "description": "Elegant ceramic dinner set with 16 pieces",
+    "category": "home-decoration",
+    "price": 159.99,
+    "discountPercentage": 18,
+    "rating": 4.5,
+    "stock": 40,
+    "tags": ["home-decoration", "dinner set", "ceramic", "elegant"],
+    "brand": "Elegant Home",
+    "sku": "EH-DINNER-044",
+    "weight": 5,
+    "dimensions": {
+      "width": 60,
+      "height": 40,
+      "depth": 30
+    },
+    "warrantyInformation": "1 year warranty",
+    "shippingInformation": "Ships in 3-5 days",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Very stylish and durable",
+        "date": "2025-09-01T17:15:00Z",
+        "reviewerName": "Karen Smith",
+        "reviewerEmail": "karen.s@example.com"
+      }
+    ],
+    "returnPolicy": "30 days return policy",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-09-01T10:00:00Z",
+      "updatedAt": "2025-09-03T15:00:00Z",
+      "barcode": "1234567890165",
+      "qrCode": "https://example.com/qr/ehdinner"
+    },
+    "images": ["https://example.com/ceramic-dinner-1.jpg"],
+    "thumbnail": "https://example.com/ceramic-dinner-thumb.jpg"
+  },
+  {
+    "id": 45,
+    "title": "Dyson Vacuum Cleaner",
+    "description": "High suction vacuum cleaner with advanced filtration",
+    "category": "home-decoration",
+    "price": 399,
+    "discountPercentage": 10,
+    "rating": 4.6,
+    "stock": 25,
+    "tags": ["home-decoration", "vacuum", "dyson", "cleaning"],
+    "brand": "Dyson",
+    "sku": "DYSON-VAC-045",
+    "weight": 4.5,
+    "dimensions": {
+      "width": 40,
+      "height": 120,
+      "depth": 40
+    },
+    "warrantyInformation": "2 years warranty",
+    "shippingInformation": "Ships in 3-5 days",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Very powerful and efficient",
+        "date": "2025-09-02T15:00:00Z",
+        "reviewerName": "Paul Newman",
+        "reviewerEmail": "paul.n@example.com"
+      }
+    ],
+    "returnPolicy": "30 days return policy",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-09-01T11:00:00Z",
+      "updatedAt": "2025-09-03T16:00:00Z",
+      "barcode": "1234567890166",
+      "qrCode": "https://example.com/qr/dysonvac"
+    },
+    "images": ["https://example.com/dyson-vacuum-1.jpg"],
+    "thumbnail": "https://example.com/dyson-vacuum-thumb.jpg"
+  },
+  {
+    "id": 46,
+    "title": "LG 27-inch Monitor",
+    "description": "Ultra HD monitor with IPS panel and vibrant colors",
+    "category": "laptops",
+    "price": 329.99,
+    "discountPercentage": 12,
+    "rating": 4.6,
+    "stock": 35,
+    "tags": ["laptops", "lg", "monitor", "uhd"],
+    "brand": "LG",
+    "sku": "LG-MON-046",
+    "weight": 4.2,
+    "dimensions": {
+      "width": 62,
+      "height": 36,
+      "depth": 8
+    },
+    "warrantyInformation": "2 years warranty",
+    "shippingInformation": "Ships in 2-3 days",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Great display quality and performance",
+        "date": "2025-09-02T11:30:00Z",
+        "reviewerName": "Sandra Lee",
+        "reviewerEmail": "sandra.l@example.com"
+      }
+    ],
+    "returnPolicy": "30 days return policy",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-09-01T12:00:00Z",
+      "updatedAt": "2025-09-03T14:00:00Z",
+      "barcode": "1234567890167",
+      "qrCode": "https://example.com/qr/lgmonitor"
+    },
+    "images": ["https://example.com/lg-monitor-1.jpg"],
+    "thumbnail": "https://example.com/lg-monitor-thumb.jpg"
+  },
+  {
+    "id": 47,
+    "title": "Apple AirPods Pro",
+    "description": "Active Noise Cancellation and transparency mode",
+    "category": "mobile-accessories",
+    "price": 249,
+    "discountPercentage": 5,
+    "rating": 4.7,
+    "stock": 80,
+    "tags": ["mobile-accessories", "apple", "airpods", "wireless"],
+    "brand": "Apple",
+    "sku": "AP-AIRP-047",
+    "weight": 0.05,
+    "dimensions": {
+      "width": 2,
+      "height": 3,
+      "depth": 2
+    },
+    "warrantyInformation": "1 year warranty",
+    "shippingInformation": "Ships in 24 hours",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Excellent audio quality and features",
+        "date": "2025-09-01T16:00:00Z",
+        "reviewerName": "Ethan Hunt",
+        "reviewerEmail": "ethan.h@example.com"
+      }
+    ],
+    "returnPolicy": "30 days return policy",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-09-01T10:30:00Z",
+      "updatedAt": "2025-09-03T15:30:00Z",
+      "barcode": "1234567890168",
+      "qrCode": "https://example.com/qr/airpodspro"
+    },
+    "images": ["https://example.com/airpods-pro-1.jpg"],
+    "thumbnail": "https://example.com/airpods-pro-thumb.jpg"
+  },
+  {
+    "id": 48,
+    "title": "Sony WH-1000XM5 Headphones",
+    "description": "Industry-leading noise cancellation with excellent sound",
+    "category": "mobile-accessories",
+    "price": 399,
+    "discountPercentage": 8,
+    "rating": 4.8,
+    "stock": 45,
+    "tags": ["mobile-accessories", "sony", "headphones", "noise-cancelling"],
+    "brand": "Sony",
+    "sku": "SONY-WH1000XM5-048",
+    "weight": 0.25,
+    "dimensions": {
+      "width": 15,
+      "height": 20,
+      "depth": 7
+    },
+    "warrantyInformation": "1 year warranty",
+    "shippingInformation": "Ships in 24 hours",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "The best noise cancellation I've experienced",
+        "date": "2025-09-02T14:45:00Z",
+        "reviewerName": "Victor Cruz",
+        "reviewerEmail": "victor.c@example.com"
+      }
+    ],
+    "returnPolicy": "30 days return policy",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-09-01T11:00:00Z",
+      "updatedAt": "2025-09-03T16:00:00Z",
+      "barcode": "1234567890169",
+      "qrCode": "https://example.com/qr/sonywhxm5"
+    },
+    "images": ["https://example.com/sony-wh1000xm5-1.jpg"],
+    "thumbnail": "https://example.com/sony-wh1000xm5-thumb.jpg"
+  },
+  {
+    "id": 49,
+    "title": "Fossil Gen 6 Smartwatch",
+    "description": "Smartwatch with fitness tracking and customizable watch faces",
+    "category": "mens-watches",
+    "price": 299,
+    "discountPercentage": 10,
+    "rating": 4.5,
+    "stock": 40,
+    "tags": ["mens-watches", "fossil", "smartwatch", "fitness"],
+    "brand": "Fossil",
+    "sku": "FOSSIL-GEN6-049",
+    "weight": 0.07,
+    "dimensions": {
+      "width": 4.2,
+      "height": 4.2,
+      "depth": 1.2
+    },
+    "warrantyInformation": "1 year warranty",
+    "shippingInformation": "Ships in 24 hours",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Very user-friendly and stylish",
+        "date": "2025-09-01T15:30:00Z",
+        "reviewerName": "Ian Maxwell",
+        "reviewerEmail": "ian.m@example.com"
+      }
+    ],
+    "returnPolicy": "30 days return policy",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-09-01T12:30:00Z",
+      "updatedAt": "2025-09-03T14:40:00Z",
+      "barcode": "1234567890170",
+      "qrCode": "https://example.com/qr/fossilgen6"
+    },
+    "images": ["https://example.com/fossil-gen6-1.jpg"],
+    "thumbnail": "https://example.com/fossil-gen6-thumb.jpg"
+  },
+  {
+    "id": 50,
+    "title": "Casual T-Shirt",
+    "description": "Comfortable cotton t-shirt for everyday wear",
+    "category": "mens-shirts",
+    "price": 19.99,
+    "discountPercentage": 15,
+    "rating": 4.2,
+    "stock": 100,
+    "tags": ["mens-shirts", "t-shirt", "cotton", "casual"],
+    "brand": "Uniqlo",
+    "sku": "UNI-T-050",
+    "weight": 0.2,
+    "dimensions": {
+      "width": 30,
+      "height": 40,
+      "depth": 1
+    },
+    "warrantyInformation": "No warranty",
+    "shippingInformation": "Ships in 24 hours",
+    "availabilityStatus": "In Stock",
+    "reviews": [
+      {
+        "rating": 4,
+        "comment": "Great value for money, fits well",
+        "date": "2025-09-02T10:50:00Z",
+        "reviewerName": "Oliver Stone",
+        "reviewerEmail": "oliver.s@example.com"
+      }
+    ],
+    "returnPolicy": "30 days return policy",
+    "minimumOrderQuantity": 1,
+    "meta": {
+      "createdAt": "2025-09-01T09:20:00Z",
+      "updatedAt": "2025-09-03T11:10:00Z",
+      "barcode": "1234567890171",
+      "qrCode": "https://example.com/qr/unitshirt"
+    },
+    "images": ["https://example.com/casual-tshirt-1.jpg"],
+    "thumbnail": "https://example.com/casual-tshirt-thumb.jpg"
+  }
+]

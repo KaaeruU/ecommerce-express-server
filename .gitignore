@@ -1,0 +1,14 @@
+node_modules/
+.env
+*.log
+.DS_Store
+.vscode/
+dist/
+build/
+*.tmp
+*.temp
+*.tsbuildinfo
+
+# TypeScript
+src/**/*.js
+src/**/*.js.map

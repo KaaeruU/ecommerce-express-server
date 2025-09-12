@@ -1,0 +1,52 @@
+[
+  {
+    "slug": "smartphones",
+    "name": "Smartphones",
+    "url": "https://dummyjson.com/products/category/smartphones"
+  },
+  {
+    "slug": "beauty",
+    "name": "Beauty",
+    "url": "https://dummyjson.com/products/category/beauty"
+  },
+  {
+    "slug": "laptops",
+    "name": "Laptops",
+    "url": "https://dummyjson.com/products/category/laptops"
+  },
+  {
+    "slug": "fragrances",
+    "name": "Fragrances",
+    "url": "https://dummyjson.com/products/category/fragrances"
+  },
+  {
+    "slug": "skincare",
+    "name": "Skincare",
+    "url": "https://dummyjson.com/products/category/skincare"
+  },
+  {
+    "slug": "groceries",
+    "name": "Groceries",
+    "url": "https://dummyjson.com/products/category/groceries"
+  },
+  {
+    "slug": "home-decoration",
+    "name": "Home Decoration",
+    "url": "https://dummyjson.com/products/category/home-decoration"
+  },
+  {
+    "slug": "furniture",
+    "name": "Furniture",
+    "url": "https://dummyjson.com/products/category/furniture"
+  },
+  {
+    "slug": "womens-dresses",
+    "name": "Women's Dresses",
+    "url": "https://dummyjson.com/products/category/womens-dresses"
+  },
+  {
+    "slug": "mens-shirts",
+    "name": "Men's Shirts",
+    "url": "https://dummyjson.com/products/category/mens-shirts"
+  }
+]
